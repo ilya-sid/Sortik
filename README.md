@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="Sortik/Assets.xcassets/AppIcon.appiconset/icon_256x256@2x.png" width="180" alt="Sortik icon">
+<img src="docs/sortik-icon-transparent.png" width="180" alt="Sortik icon">
 
 # Sortik
 
